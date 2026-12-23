@@ -8,7 +8,7 @@ while len(numbers) < 50:
     num = randint(0, 50)
     numbers.append(num)
 
-def st(f):
+def New_Year(f):
     def w(*a):
         t = time.perf_counter()
         tracemalloc.start()
@@ -19,7 +19,7 @@ def st(f):
         return r
     return w
 
-@st
+@New_Year
 def counting_sort(v):
     if not v:
         return []
